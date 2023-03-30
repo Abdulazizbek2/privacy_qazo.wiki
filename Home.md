@@ -1,5 +1,6 @@
 Privacy Policy
-Trustedapp built the  Calculator Free: Simple Calculator an Ad Supported app. This SERVICE is provided by Trustedapp at no cost and is intended for use as is.
+
+FlutterUz built the Qazo: Simple Counter. This SERVICE is provided by FlutterUz at no cost and is intended for use as is.
 
 This page is used to inform visitors regarding my policies with the collection, use, and disclosure of Personal Information if anyone decided to use my Service.
 
